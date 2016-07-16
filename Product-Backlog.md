@@ -5,6 +5,7 @@
 - Move the Langrangian internal to LagrangesMethod and make the API match KanesMethod more closely.
 - `KanesMethod.kanes_equations()` and `LangrangesMethod.form_kanes_equation()` don't match, it'd be nice to have same semantics.
 - Make the methods run in one call instead of an init and a equations formation
+- Make spatial vector object to featherstone's method
 
 # ReferenceFrame
 
