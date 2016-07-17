@@ -14,3 +14,7 @@
 # Vectors
 
 - Make vectors immutable
+
+# System
+
+- It is annoying that the constants_symbols (and similar attributes) are stored as sets.
