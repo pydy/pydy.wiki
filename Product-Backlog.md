@@ -1,4 +1,5 @@
 - Extract sympy.physics.mechanics stuff to pydy
+    - Would lose the fact that the test code is run for every commit of sympy
 
 # EOMMethod
 
