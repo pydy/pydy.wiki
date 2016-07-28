@@ -11,6 +11,10 @@
 
 - `ReferenceFrame.ang_vel_in()` doesn't match the api of `Point.vel()`
 
+# Body
+
+- Provide a body frame for body objects that are not attached to joints, center of mass or anything else (Sherm said this is useful for design studies). Could leave it centered on the center of mass if a location for center of mass is not provided.
+
 # Vectors
 
 - Make vectors immutable
