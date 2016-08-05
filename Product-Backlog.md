@@ -11,6 +11,7 @@
 # ReferenceFrame
 
 - `ReferenceFrame.ang_vel_in()` doesn't match the api of `Point.vel()`
+- CoordinateSystem object that contains information about orientation and position? (Combination of referenceframe with an origin point)
 
 # Body
 
