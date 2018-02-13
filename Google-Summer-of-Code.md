@@ -12,6 +12,21 @@ inspiration.
 
 - [[GSoC Potential Mentoring Organizations]]
 
+# 2018
+
+PyDy will potentially have projects under SymPy and/or the Python Software Foundation this
+year depending on the applications and whether code ends up in the SymPy or PyDy repositories.
+
+- [[GSoc 2018 Student Application Instructions]]
+- [[GSoc 2018 Ideas]]
+- [[GSoC 2018 Student Application Template]]
+- [[GSoC 2018 Mentor Instructions]]
+- Potential Mentors [Name|github id|melange id]
+  - Jason Moore | moorepants | moorepants
+
+- Applications
+  - [[GSoC 2018 Application <student name>: <project title>]]
+
 # 2016
 
 PyDy will have projects under SymPy and/or the Python Software Foundation this
