@@ -1,3 +1,7 @@
+**GSoc 2018**
+- [[GSoc 2018 Ideas]]
+- [[GSoC 2018 Student Application Template]]
+
 **GSoc 2016**
 - [[GSoc 2016 Ideas]]
 - [[GSoC 2016 Student Application Template]]
